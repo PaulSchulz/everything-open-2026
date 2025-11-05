@@ -1,0 +1,6 @@
+#+TITLE: Everthing Open 2026 - Presentation
+
+* everything-open-2026
+Presentation and files for the [[https://2026.everythingopen.au/][Everything Open 2026]] Conference, Canberra
+
+Proposal - [[https://2026.everythingopen.au/proposals/16/]["Catch the Flash - Measuring household power usage"]]
